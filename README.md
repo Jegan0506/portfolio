@@ -272,3 +272,4 @@ Edit CSS custom properties in `frontend/src/index.css` under `:root`:
 ## 📄 License
 
 MIT — free to use for personal portfolios. Please swap out the placeholder content with your own information before deploying.
+# portfolio
