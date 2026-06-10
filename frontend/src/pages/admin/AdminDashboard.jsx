@@ -6,7 +6,7 @@ import {
   FiPlus, FiTrash2, FiEdit3, FiCheck, FiX, FiMail,
   FiEye, FiRefreshCw, FiStar,
 } from 'react-icons/fi';
-import { projectsAPI, skillsAPI, certificationsAPI, messagesAPI, authAPI } from '../../utils/api';
+//import { projectsAPI, skillsAPI, certificationsAPI, messagesAPI, authAPI } from '../../utils/api';
 
 /* ── Shared helpers ─────────────────────────────────────────── */
 const TABS = [
